@@ -1,0 +1,425 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nail Muse 指尖缪斯 — 美甲灵感美学</title>
+<meta name="description" content="Nail Muse 指尖缪斯 — 温柔轻奢美甲美学灵感库">
+<style>
+:root{--color-bg:#f4f4f4;--color-bg-alt:#ffffff;--color-text:#000000;--color-text-light:#6a7282;--color-text-cream:#f7f7ee;--color-text-white:#ffffff;--color-accent:#2a2a2a;--color-border:rgba(0,0,0,0.08);--color-hover:rgba(0,0,0,0.04);--font-base:"Noto Sans SC","PingFang SC","SF Pro Display","Helvetica Neue","Apple Color Emoji","Noto Color Emoji",system-ui,-apple-system,sans-serif;--spacing-xs:0.25rem;--spacing-sm:0.5rem;--spacing-md:1rem;--spacing-lg:1.5rem;--spacing-xl:2rem;--spacing-2xl:3rem;--spacing-3xl:4rem;--spacing-4xl:6rem;--max-width:1280px;--nav-height:72px;--radius-sm:4px;--radius-md:8px;--radius-lg:12px;--shadow-sm:0 1px 3px rgba(0,0,0,0.04);--shadow-md:0 4px 12px rgba(0,0,0,0.06);--shadow-lg:0 8px 24px rgba(0,0,0,0.08);--transition:0.3s cubic-bezier(0.22,1,0.36,1);--ease-out:cubic-bezier(0.22,1,0.36,1)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+body{font-family:var(--font-base);background:var(--color-bg);color:var(--color-text);line-height:1.6;font-size:16px;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{border:none;background:none;cursor:pointer;font-family:inherit}
+ul{list-style:none}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 var(--spacing-lg)}
+h1,h2,h3,h4{font-weight:600;line-height:1.3;letter-spacing:0}
+.section-label{font-size:0.75rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--color-text-light);margin-bottom:var(--spacing-sm);font-weight:500}
+.section-title{font-size:clamp(1.5rem,3.5vw,2.5rem);margin-bottom:var(--spacing-md)}
+.section-desc{font-size:clamp(0.9rem,1.2vw,1.05rem);color:var(--color-text-light);max-width:580px;line-height:1.7}
+.nav{position:fixed;top:0;left:0;right:0;height:var(--nav-height);background:rgba(255,255,255,0.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);z-index:100;border-bottom:1px solid var(--color-border);transition:var(--transition)}
+.nav-inner{display:flex;align-items:center;justify-content:center;gap:var(--spacing-3xl);height:100%;max-width:var(--max-width);margin:0 auto;padding:0 var(--spacing-lg)}
+.nav-brand{display:flex;align-items:center;gap:var(--spacing-sm)}
+.nav-logo{font-size:1.2rem;font-weight:650;letter-spacing:-0.01em}
+.nav-logo-sub{font-size:0.85rem;color:var(--color-text-light);font-weight:400;padding:2px 10px;border-left:1px solid var(--color-border)}
+.nav-links{display:flex;align-items:center;gap:var(--spacing-md)}
+.nav-links a{font-size:0.95rem;font-weight:500;color:var(--color-text);padding:9px 22px;border-radius:999px;background:rgba(0,0,0,0.04);transition:all var(--transition)}
+.nav-links a:hover{background:var(--color-text);color:var(--color-text-white)}
+.nav-cta{display:inline-flex;align-items:center;gap:6px;padding:9px 22px;background:var(--color-text);color:var(--color-text-white) !important;border-radius:999px;font-size:0.95rem;font-weight:500;transition:transform var(--transition),box-shadow var(--transition)}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:var(--shadow-md)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;padding:var(--spacing-sm);cursor:pointer;background:none;border:none}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--color-text);border-radius:1px;transition:var(--transition)}
+.nav-toggle.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.active span:nth-child(2){opacity:0}
+.nav-toggle.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:var(--nav-height);background:linear-gradient(180deg,#f4f4f4 0%,#ffffff 100%);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.3fr 0.7fr;gap:var(--spacing-3xl);align-items:center;padding:var(--spacing-4xl) 0}
+.hero-content{opacity:0;transform:translateY(30px);animation:heroFadeIn 0.8s var(--ease-out) 0.2s forwards}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;background:var(--color-text);color:var(--color-text-white);border-radius:999px;font-size:0.75rem;font-weight:500;letter-spacing:0.04em;margin-bottom:var(--spacing-lg)}
+.hero-title{font-size:clamp(2.3rem,5.8vw,4.2rem);font-weight:650;letter-spacing:-0.02em;line-height:1.15;margin-bottom:var(--spacing-xl)}
+.hero-title em{font-style:normal;display:block;color:var(--color-text-light);font-weight:400;font-size:0.55em;letter-spacing:0;margin-top:var(--spacing-sm)}
+.hero-desc{font-size:clamp(1rem,1.4vw,1.2rem);color:var(--color-text-light);line-height:1.8;max-width:520px;margin-bottom:var(--spacing-xl)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--spacing-md);margin-bottom:var(--spacing-xl)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:999px;font-size:0.9rem;font-weight:500;transition:transform var(--transition),box-shadow var(--transition),background var(--transition)}
+.btn-primary{background:var(--color-text);color:var(--color-text-white)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,0.15)}
+.btn-secondary{background:transparent;color:var(--color-text);border:1.5px solid var(--color-text)}
+.btn-secondary:hover{transform:translateY(-2px);background:var(--color-hover)}
+.btn-icon{width:20px;height:20px}
+.hero-stats{display:flex;gap:var(--spacing-2xl);margin-top:var(--spacing-lg);opacity:0;animation:heroFadeIn 0.8s var(--ease-out) 0.6s forwards}
+.hero-stat-num{font-size:1.5rem;font-weight:650;display:block}
+.hero-stat-label{font-size:0.8rem;color:var(--color-text-light);margin-top:4px}
+.hero-visual{opacity:0;transform:translateY(30px);animation:heroFadeIn 0.8s var(--ease-out) 0.4s forwards;max-width:420px;margin:0 auto;width:100%}
+.hero-visual-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--spacing-md)}
+.hero-nail-card{background:var(--color-bg-alt);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:var(--transition);aspect-ratio:3/4;display:flex;flex-direction:column}
+.hero-nail-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.hero-nail-card img{width:100%;height:100%;object-fit:cover;flex:1}
+.hero-nail-card .nail-label{padding:8px 0;text-align:center;font-size:0.75rem;color:var(--color-text-light);font-weight:500}
+.hero-backdrop{position:absolute;right:-10%;top:50%;transform:translateY(-50%);width:50%;height:80%;background:radial-gradient(ellipse at center,rgba(0,0,0,0.02) 0%,transparent 70%);pointer-events:none;z-index:0}
+.hero *{position:relative;z-index:1}
+@keyframes heroFadeIn{to{opacity:1;transform:translateY(0)}}
+.inspo-card-visual{overflow:hidden;aspect-ratio:1/1}
+.inspo-card-visual img{width:100%;height:100%;object-fit:cover}
+.style-card-visual{overflow:hidden;aspect-ratio:1/1}
+.style-card-visual img{width:100%;height:100%;object-fit:cover}
+.tutorial-visual{flex:0 0 120px}
+.tutorial-visual img{width:100%;height:100%;object-fit:cover;border-radius:var(--radius-sm)}
+.gallery-item{flex:0 0 220px;scroll-snap-align:start;background:var(--color-bg-alt);border-radius:var(--radius-md);padding:var(--spacing-md);text-align:center;box-shadow:var(--shadow-sm);transition:var(--transition);overflow:hidden}
+.gallery-item img{width:100%;aspect-ratio:1/1;object-fit:cover;margin:0 auto var(--spacing-sm);border-radius:var(--radius-sm)}
+.section{padding:var(--spacing-4xl) 0}
+.section-header{margin-bottom:var(--spacing-2xl)}
+.section-header.center{text-align:center}
+.section-header.center .section-desc{margin:var(--spacing-md) auto 0}
+.section-alt{background:var(--color-bg-alt)}
+.inspo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--spacing-lg)}
+.inspo-card{background:var(--color-bg);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:var(--transition);transform:translateY(30px);opacity:0}
+.inspo-card.visible{transform:translateY(0);opacity:1}
+.inspo-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.inspo-card-body{padding:var(--spacing-lg)}
+.inspo-card-body h3{font-size:0.95rem;font-weight:600;margin-bottom:var(--spacing-xs)}
+.inspo-card-body p{font-size:0.82rem;color:var(--color-text-light);line-height:1.6}
+.inspo-tag{display:inline-block;padding:2px 10px;background:var(--color-text);color:var(--color-text-white);border-radius:999px;font-size:0.65rem;margin-bottom:var(--spacing-sm);font-weight:500}
+.style-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--spacing-md)}
+.style-card{background:var(--color-bg-alt);border-radius:var(--radius-md);overflow:hidden;box-shadow:var(--shadow-sm);transition:var(--transition);transform:translateY(30px);opacity:0}
+.style-card.visible{transform:translateY(0);opacity:1}
+.style-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.style-card-body{padding:var(--spacing-md)}
+.style-card-body h3{font-size:0.85rem;font-weight:600;margin-bottom:2px}
+.style-card-body p{font-size:0.7rem;color:var(--color-text-light);line-height:1.5}
+.style-meta{display:flex;gap:var(--spacing-md);margin-top:var(--spacing-sm);font-size:0.65rem;color:var(--color-text-light)}
+.style-meta span{display:flex;align-items:center;gap:4px}
+.tutorial-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--spacing-xl)}
+.tutorial-card{background:var(--color-bg-alt);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);transition:var(--transition);display:flex;transform:translateY(30px);opacity:0}
+.tutorial-card.visible{transform:translateY(0);opacity:1}
+.tutorial-card:hover{box-shadow:var(--shadow-md);transform:translateY(-3px)}
+.tutorial-visual{flex:0 0 140px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:var(--spacing-lg);background:linear-gradient(180deg,#fafaf8 0%,#f4f4f4 100%);gap:var(--spacing-sm)}
+.tutorial-visual .step-num{font-size:0.65rem;color:var(--color-text-light);font-weight:500}
+.tutorial-body{padding:var(--spacing-lg);flex:1}
+.tutorial-body h3{font-size:0.95rem;font-weight:600;margin-bottom:var(--spacing-xs)}
+.tutorial-body p{font-size:0.82rem;color:var(--color-text-light);line-height:1.6;margin-bottom:var(--spacing-sm)}
+.tutorial-colors{display:flex;gap:6px;margin-top:var(--spacing-sm)}
+.color-swatch{width:24px;height:24px;border-radius:50%;border:1.5px solid var(--color-border);transition:transform var(--transition)}
+.color-swatch:hover{transform:scale(1.2)}
+.gallery-scroll{display:flex;gap:var(--spacing-md);overflow-x:auto;padding:var(--spacing-md) 0 var(--spacing-lg);scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:thin;scrollbar-color:var(--color-text-light) transparent}
+.gallery-scroll::-webkit-scrollbar{height:4px}
+.gallery-scroll::-webkit-scrollbar-thumb{background:var(--color-text-light);border-radius:2px}
+.gallery-scroll::-webkit-scrollbar-track{background:transparent}
+.gallery-item:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
+.gallery-item .nail-label{font-size:0.75rem;color:var(--color-text-light)}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:var(--spacing-2xl);align-items:center}
+.showcase-visual{background:linear-gradient(135deg,#f4f4f4 0%,#eaeae5 100%);border-radius:var(--radius-lg);padding:var(--spacing-3xl);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:320px;position:relative;overflow:hidden}
+.showcase-play{display:flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:50%;background:var(--color-text);color:var(--color-text-white);margin-top:var(--spacing-lg);transition:transform var(--transition),box-shadow var(--transition)}
+.showcase-play:hover{transform:scale(1.08);box-shadow:0 8px 20px rgba(0,0,0,0.15)}
+.showcase-play svg{width:20px;height:20px;fill:currentColor}
+.showcase-content h2{font-size:clamp(1.3rem,2.5vw,1.8rem);margin-bottom:var(--spacing-md)}
+.showcase-content p{color:var(--color-text-light);margin-bottom:var(--spacing-lg);line-height:1.7;max-width:480px}
+.footer{background:var(--color-text);color:var(--color-text-white);padding:var(--spacing-3xl) 0 var(--spacing-xl)}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:var(--spacing-2xl)}
+.footer-brand h3{font-size:1.1rem;font-weight:650;margin-bottom:var(--spacing-sm)}
+.footer-brand p{font-size:0.82rem;color:rgba(255,255,255,0.6);max-width:300px;line-height:1.7}
+.footer-col h4{font-size:0.75rem;text-transform:uppercase;letter-spacing:0.06em;color:rgba(255,255,255,0.4);margin-bottom:var(--spacing-md);font-weight:600}
+.footer-col a{display:block;font-size:0.85rem;color:rgba(255,255,255,0.7);padding:4px 0;transition:color var(--transition)}
+.footer-col a:hover{color:var(--color-text-white)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);margin-top:var(--spacing-2xl);padding-top:var(--spacing-lg);display:flex;justify-content:space-between;align-items:center;font-size:0.75rem;color:rgba(255,255,255,0.4)}
+.footer-bottom-links{display:flex;gap:var(--spacing-lg)}
+.footer-bottom-links a{color:rgba(255,255,255,0.5);transition:color var(--transition)}
+.footer-bottom-links a:hover{color:var(--color-text-white)}
+.reveal{transform:translateY(30px);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal.visible{transform:translateY(0);opacity:1}
+.reveal-delay-1{transition-delay:0.1s}
+.reveal-delay-2{transition-delay:0.2s}
+.reveal-delay-3{transition-delay:0.3s}
+.reveal-delay-4{transition-delay:0.4s}
+
+/* ===== Extra Animations ===== */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideInLeft{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:translateX(0)}}
+@keyframes slideInRight{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
+@keyframes scaleIn{from{opacity:0;transform:scale(0.95)}to{opacity:1;transform:scale(1)}}
+@keyframes navSlideDown{from{transform:translateY(-100%);opacity:0}to{transform:translateY(0);opacity:1}}
+.nav{animation:navSlideDown 0.5s var(--ease-out) forwards}
+.nav-links a{position:relative;overflow:hidden}
+.nav-links a::after{content:"";position:absolute;bottom:6px;left:50%;width:0;height:2px;background:var(--color-text);transition:all var(--transition);transform:translateX(-50%)}
+.nav-links a:hover::after{width:60%}
+.reveal-up{transform:translateY(40px);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-up.visible{transform:translateY(0);opacity:1}
+.reveal-scale{transform:scale(0.92);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-scale.visible{transform:scale(1);opacity:1}
+.reveal-left{transform:translateX(-30px);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-left.visible{transform:translateX(0);opacity:1}
+.reveal-right{transform:translateX(30px);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-right.visible{transform:translateX(0);opacity:1}
+.reveal-delay-5{transition-delay:0.5s}
+.reveal-delay-6{transition-delay:0.6s}
+@keyframes fadeInUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes slideInLeft{from{opacity:0;transform:translateX(-30px)}to{opacity:1;transform:translateX(0)}}
+@keyframes slideInRight{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
+@keyframes scaleIn{from{opacity:0;transform:scale(0.95)}to{opacity:1;transform:scale(1)}}
+@keyframes navSlideDown{from{transform:translateY(-100%);opacity:0}to{transform:translateY(0);opacity:1}}
+.nav{animation:navSlideDown 0.5s var(--ease-out) forwards}
+.nav-links a::after{content:"";position:absolute;bottom:6px;left:50%;width:0;height:2px;background:var(--color-text);transition:all var(--transition);transform:translateX(-50%)}
+.nav-links a:hover::after{width:60%}
+.reveal-up{transform:translateY(40px);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-up.visible{transform:translateY(0);opacity:1}
+.reveal-scale{transform:scale(0.92);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-scale.visible{transform:scale(1);opacity:1}
+.reveal-left{transform:translateX(-30px);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-left.visible{transform:translateX(0);opacity:1}
+.reveal-right{transform:translateX(30px);opacity:0;transition:transform 0.7s var(--ease-out),opacity 0.7s var(--ease-out)}
+.reveal-right.visible{transform:translateX(0);opacity:1}
+.reveal-delay-5{transition-delay:0.5s}
+.reveal-delay-6{transition-delay:0.6s}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-up,.reveal-scale,.reveal-left,.reveal-right,.hero-content,.hero-visual,.hero-stats,.nav{animation:none!important;transform:none!important;opacity:1!important}}
+
+@keyframes fadeInUp{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInScale{from{opacity:0;transform:scale(0.92)}to{opacity:1;transform:scale(1)}}
+@keyframes slideFade{from{opacity:0;transform:translateX(-20px)}to{opacity:1;transform:translateX(0)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulseGlow{0%,100%{box-shadow:0 0 0 0 rgba(42,42,42,0.1)}50%{box-shadow:0 0 0 8px rgba(42,42,42,0)}}
+@keyframes countUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.shop-reveal{transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+.shop-reveal img{transition:transform 0.8s cubic-bezier(0.16,1,0.3,1)}
+.shop-card{transition:transform 0.5s cubic-bezier(0.16,1,0.3,1),box-shadow 0.5s cubic-bezier(0.16,1,0.3,1)}
+.shop-card:hover{transform:translateY(-6px) scale(1.01);box-shadow:0 20px 40px rgba(0,0,0,0.08),0 8px 16px rgba(0,0,0,0.04)}
+.shop-card:hover img{transform:scale(1.06)}
+.shop-btn{position:relative;overflow:hidden}
+.shop-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,0.15) 50%,transparent 70%);background-size:200% 100%;animation:shimmer 3s ease-in-out infinite;pointer-events:none}
+.section-alt .shop-card:hover{box-shadow:0 20px 48px rgba(0,0,0,0.06),0 8px 16px rgba(0,0,0,0.03)}
+.nav-links a{position:relative;overflow:hidden;transition:all 0.4s cubic-bezier(0.16,1,0.3,1)}
+.nav-links a::after{content:"";position:absolute;bottom:6px;left:50%;width:0;height:2px;background:currentColor;transition:all 0.4s cubic-bezier(0.16,1,0.3,1);transform:translateX(-50%)}
+.nav-links a:hover::after{width:70%}
+.nav-links a:hover{transform:translateY(-1px);box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+.hero .btn{transition:all 0.4s cubic-bezier(0.16,1,0.3,1)}
+.hero .btn:hover{transform:translateY(-3px) scale(1.02)}
+.inspo-tag{transition:all 0.3s ease}
+.inspo-tag:hover{transform:scale(1.05)}
+.color-swatch{transition:all 0.3s cubic-bezier(0.16,1,0.3,1)}
+.color-swatch:hover{transform:scale(1.25);box-shadow:0 4px 12px rgba(0,0,0,0.15)}
+.gallery-item{transition:all 0.5s cubic-bezier(0.16,1,0.3,1)}
+.gallery-item:hover img{transform:scale(1.08)}
+.gallery-item img{transition:transform 0.5s cubic-bezier(0.16,1,0.3,1)}
+.footer a{transition:all 0.3s ease;display:inline-block}
+.footer a:hover{transform:translateX(4px)}
+.footer-brand,.footer-col,.footer-bottom{transition:transform 0.7s cubic-bezier(0.16,1,0.3,1),opacity 0.7s cubic-bezier(0.16,1,0.3,1)}
+.reveal-up{transform:translateY(40px);opacity:0;transition:transform 0.7s cubic-bezier(0.16,1,0.3,1),opacity 0.7s cubic-bezier(0.16,1,0.3,1)}
+.reveal-up.visible{transform:translateY(0);opacity:1}
+.reveal-scale{transform:scale(0.92);opacity:0;transition:transform 0.7s cubic-bezier(0.16,1,0.3,1),opacity 0.7s cubic-bezier(0.16,1,0.3,1)}
+.reveal-scale.visible{transform:scale(1);opacity:1}
+.reveal-left{transform:translateX(-20px);opacity:0;transition:transform 0.7s cubic-bezier(0.16,1,0.3,1),opacity 0.7s cubic-bezier(0.16,1,0.3,1)}
+.reveal-left.visible{transform:translateX(0);opacity:1}
+.reveal-right{transform:translateX(20px);opacity:0;transition:transform 0.7s cubic-bezier(0.16,1,0.3,1),opacity 0.7s cubic-bezier(0.16,1,0.3,1)}
+.reveal-right.visible{transform:translateX(0);opacity:1}
+.reveal-delay-1{transition-delay:0.08s}
+.reveal-delay-2{transition-delay:0.16s}
+.reveal-delay-3{transition-delay:0.24s}
+.reveal-delay-4{transition-delay:0.32s}
+.reveal-delay-5{transition-delay:0.42s}
+.reveal-delay-6{transition-delay:0.52s}
+.section{padding:var(--spacing-4xl) 0;transition:background 0.6s ease}
+.hero-stat-num{display:inline-block;animation:countUp 0.6s cubic-bezier(0.16,1,0.3,1) 0.6s both}
+.showcase-play{animation:pulseGlow 2.5s ease-in-out infinite}
+.showcase-play:hover{animation:none;transform:scale(1.1);box-shadow:0 12px 28px rgba(0,0,0,0.18)}
+@media(prefers-reduced-motion:reduce){.reveal,.reveal-up,.reveal-scale,.reveal-left,.reveal-right,.hero-content,.hero-visual,.hero-stats,.nav,.shop-card,.shop-reveal,.hero .btn,.inspo-tag,.color-swatch,.gallery-item,.footer a{animation:none!important;transform:none!important;opacity:1!important;transition:none!important}}
+@media(max-width:1024px){
+.hero-grid{grid-template-columns:1fr;gap:var(--spacing-2xl);text-align:center}
+.hero-desc{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
+.hero-stats{justify-content:center}
+.hero-visual-grid{max-width:400px;margin:0 auto}
+.style-grid{grid-template-columns:repeat(2,1fr)}
+.showcase{grid-template-columns:1fr;text-align:center}
+.showcase-content p{margin-left:auto;margin-right:auto}
+.footer-inner{grid-template-columns:1fr 1fr;gap:var(--spacing-xl)}
+.tutorial-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+.nav-inner{justify-content:space-between;gap:0}
+.nav-links{position:fixed;top:var(--nav-height);left:0;right:0;background:rgba(255,255,255,0.98);backdrop-filter:blur(16px);flex-direction:column;padding:var(--spacing-lg);gap:var(--spacing-md);transform:translateY(-120%);opacity:0;transition:transform 0.4s var(--ease-out),opacity 0.3s;border-bottom:1px solid var(--color-border);pointer-events:none}
+.nav-links.open{transform:translateY(0);opacity:1}
+.nav-links a{font-size:0.95rem;padding:var(--spacing-sm) 0;width:100%;text-align:center;background:transparent;border-radius:0}
+.nav-links a:hover{background:var(--color-hover);color:var(--color-text)}
+.nav-cta{width:100%;justify-content:center}
+.nav-toggle{display:flex}
+.inspo-grid{grid-template-columns:1fr;max-width:400px;margin:0 auto}
+.style-grid{grid-template-columns:repeat(2,1fr);gap:var(--spacing-sm)}
+.tutorial-card{flex-direction:column}
+.tutorial-visual{flex:0 0 auto;flex-direction:row;padding:var(--spacing-md);gap:var(--spacing-md)}
+.footer-inner{grid-template-columns:1fr;text-align:center}
+.footer-brand p{margin:0 auto}
+.footer-bottom{flex-direction:column;gap:var(--spacing-md);text-align:center}
+.hero{padding-top:calc(var(--nav-height) + var(--spacing-lg))}
+.hero-visual-grid{max-width:320px}
+.showcase-visual{min-height:240px;padding:var(--spacing-xl)}
+.gallery-item{flex:0 0 160px}
+}
+@media(max-width:480px){
+.hero-title{font-size:clamp(1.8rem,8vw,2.2rem)}
+.section{padding:var(--spacing-2xl) 0}
+.hero-visual-grid{gap:var(--spacing-sm)}
+.style-grid{grid-template-columns:1fr 1fr;gap:var(--spacing-sm)}
+.container{padding:0 var(--spacing-md)}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+<div class="nav-inner">
+<div class="nav-brand"><span class="nav-logo">Nail Muse</span><span class="nav-logo-sub">指尖缪斯</span></div>
+<div class="nav-links" role="menubar">
+<a href="#inspired" role="menuitem">指尖美学灵感</a>
+<a href="#styles" role="menuitem">美甲款式图库</a>
+<a href="#tutorials" role="menuitem">配色教程专栏</a>
+<a href="#trends" role="menuitem">热门趋势</a>
+<a href="#showcase" class="nav-cta" role="menuitem">
+<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>Get Inspired</a>
+</div></div>
+<button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</nav>
+<section class="hero" id="main" aria-label="Nail Muse hero">
+<div class="hero-backdrop" aria-hidden="true"></div>
+<div class="container hero-grid">
+<div class="hero-content">
+<div class="hero-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"></path></svg>指尖美学灵感</div>
+<h1 class="hero-title">Nail Muse<em>指尖缪斯 · 指尖美甲灵感美学</em></h1>
+<p class="hero-desc">探索温柔轻奢的美甲美学世界。从色彩搭配到款式设计，我们为你的指尖寻找下一份灵感。</p>
+<div class="hero-actions">
+<a href="#showcase" class="btn btn-primary shop-btn"><svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>Play showcase video</a>
+<a href="#styles" class="btn btn-secondary shop-btn">Nail style demonstration<svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a>
+</div>
+<div class="hero-stats">
+<div><span class="hero-stat-num">200+</span><span class="hero-stat-label">美甲灵感</span></div>
+<div><span class="hero-stat-num">50+</span><span class="hero-stat-label">配色方案</span></div>
+<div><span class="hero-stat-num">30+</span><span class="hero-stat-label">教程专栏</span></div>
+</div></div>
+<div class="hero-visual">
+<div class="hero-visual-grid">
+<div class="hero-nail-card shop-reveal"><img src="assets/nail-01.png" alt="法式优雅" loading="lazy"><span class="nail-label">法式优雅</span></div>
+<div class="hero-nail-card shop-reveal"><img src="assets/nail-02.png" alt="樱桃正红" loading="lazy"><span class="nail-label">樱桃正红</span></div>
+<div class="hero-nail-card shop-reveal"><img src="assets/nail-03.png" alt="玫瑰金闪" loading="lazy"><span class="nail-label">玫瑰金闪</span></div>
+<div class="hero-nail-card shop-reveal"><img src="assets/nail-04.png" alt="裸感简约" loading="lazy"><span class="nail-label">裸感简约</span></div>
+</div></div></div></section>
+
+<section class="section" id="inspired" aria-label="指尖美学灵感库">
+<div class="container">
+<div class="section-header center reveal shop-reveal">
+<p class="section-label">Inspiration</p>
+<h2 class="section-title">指尖美学灵感库</h2>
+<p class="section-desc">精选美甲款式，从经典法式到先锋设计，每一款都是指尖的艺术表达。</p>
+</div>
+<div class="inspo-grid">
+<div class="inspo-card shop-card reveal reveal-delay-1"><div class="inspo-card-visual"><img src="assets/nail-05.png" alt="樱花粉渐变美甲" loading="lazy"></div><div class="inspo-card-body"><span class="inspo-tag">温柔风</span><h3>樱花粉渐变</h3><p>裸粉底色搭配樱花粉渐变，温柔中带着少女感，适合日常通勤与约会。</p></div></div>
+<div class="inspo-card shop-card reveal reveal-delay-2"><div class="inspo-card-visual"><img src="assets/nail-06.png" alt="大理石墨韵美甲" loading="lazy"></div><div class="inspo-card-body"><span class="inspo-tag">气质款</span><h3>大理石墨韵</h3><p>灰白大理石纹理搭配透明底胶，清冷高级，诠释简约而不简单的美学。</p></div></div>
+<div class="inspo-card shop-card reveal reveal-delay-3"><div class="inspo-card-visual"><img src="assets/nail-07.png" alt="午夜星河美甲" loading="lazy"></div><div class="inspo-card-body"><span class="inspo-tag">轻奢风</span><h3>午夜星河</h3><p>深邃午夜蓝底色，点缀金色星光细闪，如浩瀚星河落于指尖。</p></div></div>
+</div></div></section>
+<section class="section section-alt" id="styles" aria-label="美甲款式图库">
+<div class="container">
+<div class="section-header center reveal shop-reveal">
+<p class="section-label">Gallery</p>
+<h2 class="section-title">美甲款式图库</h2>
+<p class="section-desc">8 款精选美甲展示案例，从色彩搭配到装饰细节，为你提供源源不断的指尖灵感。</p>
+</div>
+<div class="style-grid">
+<div class="style-card shop-card reveal reveal-delay-1"><div class="style-card-visual"><img src="assets/nail-08.png" alt="杏仁奶茶美甲" loading="lazy"></div><div class="style-card-body"><h3>杏仁奶茶</h3><p>温润奶茶色 · 日常通勤款</p><div class="style-meta"><span>简约</span><span>短甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-2"><div class="style-card-visual"><img src="assets/nail-09.png" alt="花瓣轻语美甲" loading="lazy"></div><div class="style-card-body"><h3>花瓣轻语</h3><p>裸粉花瓣勾勒 · 温柔气质款</p><div class="style-meta"><span>精致</span><span>中甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-3"><div class="style-card-visual"><img src="assets/nail-10.png" alt="抹茶慕斯美甲" loading="lazy"></div><div class="style-card-body"><h3>抹茶慕斯</h3><p>清新抹茶绿 · 春夏元气款</p><div class="style-meta"><span>清新</span><span>中甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-4"><div class="style-card-visual"><img src="assets/nail-11.png" alt="薰衣草田美甲" loading="lazy"></div><div class="style-card-body"><h3>薰衣草田</h3><p>梦幻淡紫 · 仙女气质款</p><div class="style-meta"><span>浪漫</span><span>长甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-1"><div class="style-card-visual"><img src="assets/nail-12.png" alt="落日余晖美甲" loading="lazy"></div><div class="style-card-body"><h3>落日余晖</h3><p>温暖姜黄 · 秋日氛围款</p><div class="style-meta"><span>暖色</span><span>短甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-2"><div class="style-card-visual"><img src="assets/nail-13.png" alt="冰蓝海浪美甲" loading="lazy"></div><div class="style-card-body"><h3>冰蓝海浪</h3><p>清透冰蓝 · 夏日清凉款</p><div class="style-meta"><span>清透</span><span>中甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-3"><div class="style-card-visual"><img src="assets/nail-14.png" alt="蜜桃甜心美甲" loading="lazy"></div><div class="style-card-body"><h3>蜜桃甜心</h3><p>蜜桃粉嫩 · 甜美约会款</p><div class="style-meta"><span>甜美</span><span>短甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-4"><div class="style-card-visual"><img src="assets/nail-15.png" alt="焦糖玛奇朵美甲" loading="lazy"></div><div class="style-card-body"><h3>焦糖玛奇朵</h3><p>暖调焦糖 · 秋冬氛围款</p><div class="style-meta"><span>暖色</span><span>中甲</span></div></div></div>
+</div></div></section>
+<section class="section" id="tutorials" aria-label="配色教程专栏">
+<div class="container">
+<div class="section-header center reveal shop-reveal">
+<p class="section-label">Tutorials</p>
+<h2 class="section-title">配色教程专栏</h2>
+<p class="section-desc">从配色原理到实操步骤，带你掌握专业美甲搭配技巧。</p>
+</div>
+<div class="tutorial-grid">
+<div class="tutorial-card shop-card reveal reveal-delay-1"><div class="tutorial-visual"><span class="step-num">Step 01</span><img src="assets/nail-16.png" alt="法式渐变美甲" loading="lazy"></div><div class="tutorial-body"><h3>法式渐变 · 裸粉过渡</h3><p>从裸色底胶开始，用海绵蘸取粉色甲油轻轻拍打指尖，打造自然渐变的法式效果。最后涂上亮油封层。</p><div class="tutorial-colors"><span class="color-swatch" style="background:#f5e6d3"></span><span class="color-swatch" style="background:#f8bbd0"></span><span class="color-swatch" style="background:#ffffff"></span></div></div></div>
+<div class="tutorial-card shop-card reveal reveal-delay-2"><div class="tutorial-visual"><span class="step-num">Step 02</span><img src="assets/nail-17.png" alt="薰衣草美甲" loading="lazy"></div><div class="tutorial-body"><h3>薰衣草 · 同色系搭配</h3><p>淡紫打底，用深紫色甲油在甲面画出不规则圆点。点缀银色亮片，同色系搭配营造层次感。</p><div class="tutorial-colors"><span class="color-swatch" style="background:#f3e5f5"></span><span class="color-swatch" style="background:#ce93d8"></span><span class="color-swatch" style="background:#ba68c8"></span><span class="color-swatch" style="background:#f5f5f5"></span></div></div></div>
+<div class="tutorial-card shop-card reveal reveal-delay-3"><div class="tutorial-visual"><span class="step-num">Step 03</span><img src="assets/nail-13.png" alt="冰蓝海浪美甲" loading="lazy"></div><div class="tutorial-body"><h3>冰蓝海浪 · 对比色点睛</h3><p>冰蓝色打底，用细笔蘸取深蓝色甲油画波浪线条。在无名指点缀金色亮片，冷暖对比让设计更有节奏感。</p><div class="tutorial-colors"><span class="color-swatch" style="background:#e0f7fa"></span><span class="color-swatch" style="background:#26c6da"></span><span class="color-swatch" style="background:#f9a825"></span></div></div></div>
+<div class="tutorial-card shop-card reveal reveal-delay-4"><div class="tutorial-visual"><span class="step-num">Step 04</span><img src="assets/nail-19.png" alt="酒红纯色美甲" loading="lazy"></div><div class="tutorial-body"><h3>午夜星河 · 深色系搭配</h3><p>深蓝底色搭配金色细闪，用亮油调和金粉轻拍甲面。深色背景衬托金色星光，轻奢质感瞬间提升。</p><div class="tutorial-colors"><span class="color-swatch" style="background:#1a1a2e"></span><span class="color-swatch" style="background:#e8c56d"></span><span class="color-swatch" style="background:#f5f5f5"></span></div></div></div>
+</div></div></section>
+<section class="section" id="trends" aria-label="热门美甲趋势">
+<div class="container">
+<div class="section-header center reveal shop-reveal">
+<p class="section-label">Trending</p>
+<h2 class="section-title">热门美甲趋势</h2>
+<p class="section-desc">小红书、抖音最新美甲趋势速递。从社交媒体热门配色到明星同款，掌握指尖潮流风向标。</p>
+</div>
+<div class="style-grid">
+<div class="style-card shop-card reveal reveal-delay-1"><div class="style-card-visual"><img src="assets/nail-05.png" alt="樱花渐变" loading="lazy"></div><div class="style-card-body"><h3>樱花渐变</h3><p>小红书 10w+ 收藏 · 春夏限定</p><div class="style-meta"><span>热门</span><span>短甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-2"><div class="style-card-visual"><img src="assets/nail-06.png" alt="大理石纹" loading="lazy"></div><div class="style-card-body"><h3>大理石纹</h3><p>抖音美甲师爆款 · 清冷高级</p><div class="style-meta"><span>热门</span><span>中甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-3"><div class="style-card-visual"><img src="assets/nail-03.png" alt="玫瑰金闪" loading="lazy"></div><div class="style-card-body"><h3>玫瑰金闪</h3><p>ins博主同款 · 派对必备</p><div class="style-meta"><span>热门</span><span>长甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-4"><div class="style-card-visual"><img src="assets/nail-18.png" alt="薄荷清凉" loading="lazy"></div><div class="style-card-body"><h3>薄荷清凉</h3><p>盐系穿搭标配 · 夏日顶流</p><div class="style-meta"><span>热门</span><span>中甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-1"><div class="style-card-visual"><img src="assets/nail-19.png" alt="樱桃红" loading="lazy"></div><div class="style-card-body"><h3>樱桃红</h3><p>显白王者 · 复古正红回归</p><div class="style-meta"><span>热门</span><span>中甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-2"><div class="style-card-visual"><img src="assets/nail-07.png" alt="午夜星河" loading="lazy"></div><div class="style-card-body"><h3>午夜星河</h3><p>轻奢星夜 · 晚宴女王款</p><div class="style-meta"><span>热门</span><span>长甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-3"><div class="style-card-visual"><img src="assets/nail-17.png" alt="薰衣草紫" loading="lazy"></div><div class="style-card-body"><h3>薰衣草紫</h3><p>仙女色回归 · 梦幻紫色系</p><div class="style-meta"><span>热门</span><span>长甲</span></div></div></div>
+<div class="style-card shop-card reveal reveal-delay-4"><div class="style-card-visual"><img src="assets/nail-20.png" alt="抹茶绿" loading="lazy"></div><div class="style-card-body"><h3>抹茶绿</h3><p>日系杂志封面款 · 清新百搭</p><div class="style-meta"><span>热门</span><span>短甲</span></div></div></div>
+</div></div></section>
+<section class="section section-alt" id="showcase" aria-label="视频展示">
+<div class="container">
+<div class="showcase">
+<div class="showcase-visual reveal"><div class="showcase-play" tabindex="0" role="button" aria-label="播放展示视频"><svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></div></div>
+<div class="showcase-content reveal reveal-delay-3">
+<p class="section-label">Nail Muse</p>
+<h2>Nail style demonstration</h2>
+<p>观看完整的指尖美学展示视频，从底胶到封层，每一步都细致呈现。7 款精选美甲，带你感受色彩与指尖的对话。</p>
+<a href="#styles" class="btn btn-primary shop-btn"><svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>浏览全部款式</a>
+</div></div></div></section>
+
+<section class="section" aria-label="横向款式滚动图集">
+<div class="container">
+<div class="section-header center reveal shop-reveal">
+<p class="section-label">Gallery</p>
+<h2 class="section-title">款式案例精选</h2>
+<p class="section-desc">左右滑动浏览更多美甲款式案例，发现属于你的指尖灵感。</p>
+</div>
+<div class="gallery-scroll">
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-21.png" alt="碎钻猫眼" loading="lazy"><span class="nail-label">碎钻猫眼</span></div>
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-22.png" alt="燕麦奶霜" loading="lazy"><span class="nail-label">燕麦奶霜</span></div>
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-23.png" alt="黑白法式" loading="lazy"><span class="nail-label">黑白法式</span></div>
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-11.png" alt="薰衣草田" loading="lazy"><span class="nail-label">薰衣草田</span></div>
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-12.png" alt="落日余晖" loading="lazy"><span class="nail-label">落日余晖</span></div>
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-13.png" alt="冰蓝海浪" loading="lazy"><span class="nail-label">冰蓝海浪</span></div>
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-15.png" alt="焦糖玛奇朵" loading="lazy"><span class="nail-label">焦糖玛奇朵</span></div>
+<div class="gallery-item shop-reveal reveal"><img src="assets/nail-07.png" alt="午夜星河" loading="lazy"><span class="nail-label">午夜星河</span></div>
+</div></div></section>
+
+<footer class="footer" role="contentinfo">
+<div class="container">
+<div class="footer-inner">
+<div class="footer-brand reveal"><h3>Nail Muse <span style="font-weight:400;color:rgba(255,255,255,0.5);font-size:0.9rem">指尖缪斯</span></h3><p>温柔轻奢美甲美学灵感库。发现指尖上的艺术，探索色彩与设计的无限可能。</p></div>
+<div class="footer-col reveal"><h4>Navigate</h4><a href="#inspired">指尖美学灵感库</a><a href="#styles">美甲款式图库</a><a href="#tutorials">配色教程专栏</a><a href="#trends">热门趋势</a></div>
+<div class="footer-col reveal"><h4>Connect</h4><a href="#showcase">视频展示</a><a href="#styles">款式浏览</a><a href="#tutorials">配色教程</a><a href="#">联系我们</a></div>
+<div class="footer-col reveal"><h4>Legal</h4><a href="#">Terms of Service</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a><a href="#">Contact</a></div>
+</div>
+<div class="footer-bottom reveal"<span>&copy; 2026 Nail Muse. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Terms of Service</a><a href="#">Privacy Policy</a></div></div>
+</div></footer>
+<script>
+const toggle=document.querySelector(".nav-toggle");const navLinks=document.querySelector(".nav-links");
+toggle.addEventListener("click",function(){const open=navLinks.classList.toggle("open");toggle.classList.toggle("active");toggle.setAttribute("aria-expanded",open);});
+document.querySelectorAll(".nav-links a").forEach(function(a){a.addEventListener("click",function(){navLinks.classList.remove("open");toggle.classList.remove("active");toggle.setAttribute("aria-expanded","false");});});
+const revealEls=document.querySelectorAll(".reveal, .reveal-up, .reveal-scale, .reveal-left, .reveal-right");
+const observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target);}});},{threshold:0.1,rootMargin:"0px 0px -40px 0px"});
+revealEls.forEach(function(el){observer.observe(el);});
+const nav=document.querySelector(".nav");
+
+const sections=document.querySelectorAll("section[id]");const navItems=document.querySelectorAll(".nav-links a:not(.nav-cta)");
+window.addEventListener("scroll",function(){let current="";sections.forEach(function(s){const top=s.offsetTop-120;if(window.scrollY>=top){current=s.getAttribute("id");}});
+navItems.forEach(function(a){if(a.getAttribute("href")==="#"+current){a.style.background="var(--color-text)";a.style.color="var(--color-text-white)";}else{a.style.background="rgba(0,0,0,0.04)";a.style.color="var(--color-text)";}});},{passive:true});
+window.addEventListener("scroll",function(){var y=window.scrollY;var n=document.querySelector(".nav");if(y>80){n.style.backdropFilter="blur(20px)";n.style.boxShadow="0 1px 3px rgba(0,0,0,0.06)"}else{n.style.backdropFilter="blur(16px)";n.style.boxShadow="none"}},{passive:true});
+
+
+document.querySelectorAll(".section-alt").forEach(function(s){s.style.transition="background 0.8s ease"});
+</script>
+</body>
+</html>
